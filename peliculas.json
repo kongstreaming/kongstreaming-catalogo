@@ -1,12 +1,5 @@
 [
   {
-    "titulo": "Street Fighter",
-    "anio": "2026",
-    "estado": "EN CINE",
-    "categoria": "cine",
-    "poster": "posters/cine_Street_Fighter.jpg"
-  },
-  {
     "titulo": "18 rosas",
     "anio": "2026",
     "estado": "CALIDAD FINAL",
@@ -131,6 +124,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_Animales.jpg"
+  },
+  {
+    "titulo": "Aniquilación",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Aniquilacion.jpg"
   },
   {
     "titulo": "Apocalipsis Z Nuevo mundo",
@@ -483,6 +483,27 @@
     "poster": "posters/2026_Codigo_Venganza.jpg"
   },
   {
+    "titulo": "Cómo proteger a una estrella",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Como_proteger_a_una_estrella.jpg"
+  },
+  {
+    "titulo": "De Gaulle Francia Libre - Parte 1",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_De_Gaulle_Francia_Libre_-_Parte_1.jpg"
+  },
+  {
+    "titulo": "De Gaulle Francia libre - Parte 2",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_De_Gaulle_Francia_libre_-_Parte_2.jpg"
+  },
+  {
     "titulo": "De las cenizas Bajo tierra",
     "anio": "2026",
     "estado": "CALIDAD FINAL",
@@ -551,6 +572,20 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_El_botin.jpg"
+  },
+  {
+    "titulo": "El camino del pequeño guerrero",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_El_camino_del_pequeno_guerrero.jpg"
+  },
+  {
+    "titulo": "El Carrusel Mágico De Monkey",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_El_Carrusel_Magico_De_Monkey.jpg"
   },
   {
     "titulo": "El Club del Pie Izquierdo",
@@ -721,6 +756,13 @@
     "poster": "posters/2026_El_Momento.jpg"
   },
   {
+    "titulo": "El niño",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_El_nino.jpg"
+  },
+  {
     "titulo": "El Pasajero",
     "anio": "2026",
     "estado": "CALIDAD FINAL",
@@ -740,6 +782,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_El_Pez_Pucheros.jpg"
+  },
+  {
+    "titulo": "El poder de la red",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_El_poder_de_la_red.jpg"
   },
   {
     "titulo": "El ser querido",
@@ -803,6 +852,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_El_ultimo_gigante.jpg"
+  },
+  {
+    "titulo": "El último gran golpe",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_El_ultimo_gran_golpe.jpg"
   },
   {
     "titulo": "Elize Sombras de una Mujer",
@@ -1015,6 +1071,13 @@
     "poster": "posters/2026_Gracias_equipo.jpg"
   },
   {
+    "titulo": "Gungo y Los Juegos Cavernícolas",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Gungo_y_Los_Juegos_Cavernicolas.jpg"
+  },
+  {
     "titulo": "Góspel de Navidad",
     "anio": "2026",
     "estado": "CALIDAD FINAL",
@@ -1069,6 +1132,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_Hechizo_de_amor_La_magia_continua.jpg"
+  },
+  {
+    "titulo": "Hermanastras",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Hermanastras.jpg"
   },
   {
     "titulo": "Hermanito",
@@ -1293,6 +1363,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_La_casaca_de_Dios.jpg"
+  },
+  {
+    "titulo": "La caída de la ballena",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_La_caida_de_la_ballena.jpg"
   },
   {
     "titulo": "La desconocida",
@@ -1547,6 +1624,13 @@
     "poster": "posters/2026_La_ultima_casa.jpg"
   },
   {
+    "titulo": "La Última Cena",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_La_Ultima_Cena.jpg"
+  },
+  {
     "titulo": "Lapönia",
     "anio": "2026",
     "estado": "CALIDAD FINAL",
@@ -1671,6 +1755,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_Love_Me_Love_Me.jpg"
+  },
+  {
+    "titulo": "Madden",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Madden.jpg"
   },
   {
     "titulo": "Madre siniestra",
@@ -1827,6 +1918,13 @@
     "poster": "posters/2026_Moscas.jpg"
   },
   {
+    "titulo": "Mosquito Bowl Un partido en plena guerra",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Mosquito_Bowl_Un_partido_en_plena_guerra.jpg"
+  },
+  {
     "titulo": "Mother Mary",
     "anio": "2026",
     "estado": "CALIDAD FINAL",
@@ -1967,6 +2065,13 @@
     "poster": "posters/2026_Outcome.jpg"
   },
   {
+    "titulo": "Pacífico",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Pacifico.jpg"
+  },
+  {
     "titulo": "Padre de familia Happy Hell-o-ween",
     "anio": "2026",
     "estado": "CALIDAD FINAL",
@@ -2016,6 +2121,13 @@
     "poster": "posters/2026_Peaky_Blinders_El_hombre_inmortal.jpg"
   },
   {
+    "titulo": "Pecados",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Pecados.jpg"
+  },
+  {
     "titulo": "Peleas a Domicilio",
     "anio": "2026",
     "estado": "CALIDAD FINAL",
@@ -2028,6 +2140,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_Peligro_en_las_profundidades.jpg"
+  },
+  {
+    "titulo": "Perfectos mentirosos",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Perfectos_mentirosos.jpg"
   },
   {
     "titulo": "Pinocho",
@@ -2086,6 +2205,13 @@
     "poster": "posters/2026_Puno_de_leon.jpg"
   },
   {
+    "titulo": "Quasimodo, el alma de París",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Quasimodo_el_alma_de_Paris.jpg"
+  },
+  {
     "titulo": "Quiero Tu Sexo",
     "anio": "2026",
     "estado": "CALIDAD FINAL",
@@ -2126,6 +2252,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_Risa_y_la_cabina_del_viento.jpg"
+  },
+  {
+    "titulo": "Rivales en la nieve",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Rivales_en_la_nieve.jpg"
   },
   {
     "titulo": "Sacrificio Los elegidos",
@@ -2301,6 +2434,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_Star_Wars_The_Mandalorian_and_Grogu.jpg"
+  },
+  {
+    "titulo": "Street Fighter",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Street_Fighter.jpg"
   },
   {
     "titulo": "Strung",
@@ -2630,6 +2770,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2026",
     "poster": "posters/2026_Violencia_En_La_Frontera_2.jpg"
+  },
+  {
+    "titulo": "Viva",
+    "anio": "2026",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2026",
+    "poster": "posters/2026_Viva.jpg"
   },
   {
     "titulo": "Volver a los 17",
@@ -3666,6 +3813,13 @@
     "estado": "CALIDAD FINAL",
     "categoria": "2025",
     "poster": "posters/2025_El_demonio_que_habita_en_mi.jpg"
+  },
+  {
+    "titulo": "El Destructor",
+    "anio": "2025",
+    "estado": "CALIDAD FINAL",
+    "categoria": "2025",
+    "poster": "posters/2025_El_Destructor.jpg"
   },
   {
     "titulo": "El diablo en el camino",
